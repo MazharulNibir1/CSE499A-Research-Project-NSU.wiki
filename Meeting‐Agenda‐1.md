@@ -1,8 +1,9 @@
 # Meeting Agenda 1
 
 **Date/Location:** 12 July 2024  
-**Time:** 10:00 pm to 10:30 pm
-**Google Meet
+**Time:** 10:00 pm to 10:30 pm 
+
+Google Meet
 # Meeting Attendees
 
 * Mazharul Islam Nibir (MN)
