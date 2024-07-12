@@ -3,6 +3,12 @@
 **Date/Location:** 12 July 2024  
 **Time:** 10:00 pm to 10:30 pm
 **Google Meet
+# Meeting Attendees
+
+* Mazharul Islam Nibir (MN)
+* Shuvo Sarkar (SS)
+* Raisa Arpa (NR)
+* Imroz Rahim (IR)
 
 ## Information Updates/Reminders
 - Before 16th of July we must go through all the research papers RTK sir has provided and do some of our own research as well.
